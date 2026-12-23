@@ -10,12 +10,16 @@
     "cli": "node cli.js",
     "server": "node server.js"
   },
-  "keywords": ["data-gov-il", "israel", "government-data"],
+  "keywords": [
+    "data-gov-il",
+    "israel",
+    "government-data"
+  ],
   "author": "cypel",
   "license": "MIT",
   "dependencies": {
+    "cors": "^2.8.5",
     "data-gov-il-mcp": "latest",
-    "express": "^4.18.2",
-    "cors": "^2.8.5"
+    "express": "^4.22.3"
   }
 }
